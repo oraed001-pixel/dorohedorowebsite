@@ -1,0 +1,368 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+
+
+/* dark green background, white text */
+body {
+    background: #091d11;
+    color: white;
+    font-family: 'Roboto Flex', Arial;   
+    font-size: 16px;
+    line-height: 24px;
+}
+
+/* Every link: white, no underline  */
+a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Every image: gray background shows while the picture loads */
+img {
+    background: #555;
+}
+
+/* Big headings (h1 and h2 share the same style) */
+h1, h2 {
+    font-size: 44px;
+    line-height: 44px;
+    margin-bottom: 24px;
+}
+
+/*  used on the home page heading */
+.gray {
+    color: #c1c3c2;
+}
+
+/* intro paragraphs to look back its on the home page were i usedd the class*/
+.big {
+    font-size: 22px;
+    line-height: 27px;
+}
+
+
+.center {
+    text-align: center;
+    margin: 30px 0 12px 0;
+}
+
+
+.dark {
+    background: #2c2c2c;
+}
+
+
+/* HEADER + NAVIGATION*/
+
+/* logo on the left, nav on the right */
+header {
+    display: flex;
+    padding: 19px 9%;
+}
+
+/* Logo (home page only). Block + 50% width = left half of the header */
+.logo {
+    display: block;
+    width: 50%;
+    font-size: 50px;
+    font-weight: bold;
+    line-height: 48px;
+    color: #fee289;   
+}
+
+/* Nav in the header, right half of the page, text pushed to the right */
+header nav {
+    width: 50%;
+    text-align: right;
+    font-size: 24px;
+}
+
+/* pages with no logo, nav takes the full width instead */
+header nav.nav_full {
+    width: 100%;
+}
+
+/* Space between the nav links */
+header nav a {
+    margin-left: 50px;
+    transition: 0.4s;
+}
+
+header nav a:hover {
+    color: #fee289; /* might change the color kinda placeholder */
+    transition: 0.4s;
+    text-decoration: underline;
+}
+
+
+/* HOME PAGE */
+
+/* The row of 6 pictures. */
+.strip {
+    display: flex;
+    border: 8px solid #4a4b4b;
+}
+
+/* I asked google on how to do this: object-fit: cover. The pictures are different shapes, so this crops
+   each one to fill its box. */
+.strip img {
+    height: 232px;
+    object-fit: cover;
+}
+
+/* Widths of the 6 pictures: 1 small, 1 wide, 4 not too big */
+.s1 { width: 11%; }
+.s2 { width: 28%; }
+.s3 { width: 15.25%; }
+
+/* Reusable two-column row (home page + gallery page) */
+.two {
+    display: flex;
+    align-items: flex-start;   /* flex-start just aligns to the top */
+    padding: 48px 9%;
+}
+
+/* Columns inside .two and inside the dark boxes */
+.col {
+    width: 48%;
+}
+
+/* Only the FIRST column gets a margin on its right side */
+.col:first-child {
+    margin-right: 4%;
+}
+
+
+.col.wide {
+    width: 66%;
+}
+
+.col.narrow {
+    width: 30%;
+}
+
+/* Row of two buttons at the bottom of the home page
+   justify-content center, but for the horizontal direction (centering the buttons across the page) */
+.actions {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 40px;
+}
+
+/* The brown buttons */
+.actions a {
+    background: #5e5235;
+    border-radius: 4px;
+    padding: 14px 40px;
+    margin: 0 15px;
+}
+
+
+/* 5. GALLERY PAGE (gallery.html) */
+
+/* Red box behind the three pictures lowk dont know how to make the red box angeled but its ok */
+.collage {
+    display: flex;
+    align-items: center;
+    background: #ec1a0d;
+    padding: 47px;
+}
+
+/* The two small side sketches */
+.side {
+    width: 27%;
+    height: 360px;
+    object-fit: cover;   /*  crops the picture to fit */
+}
+
+/* The big middle ink portrait */
+.main {
+    width: 46%;
+    height: 450px;
+    object-fit: cover;   
+}
+
+/* Space between the list items */
+li {
+    margin-bottom: 24px;
+}
+
+
+.two ul {
+    padding-left: 20px;
+}
+
+/*  Shin picture on the left, text on the right  */
+.shin {
+    display: flex;
+    background: #fee289;
+    color: black;
+}
+
+
+.shin_img {
+    width: 45%;
+    object-fit: cover;   
+}
+
+
+.shin_text {
+    width: 55%;
+    padding: 8px;
+    font-size: 14px;
+}
+
+/* Title inside the Shin card */
+.shin_text h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+
+/*  6. VISIT & BIO PAGE (visit.html) */
+
+/* Centered content box that holds the whole pag */
+.box {
+    width: 85%;
+    margin: 40px auto;
+}
+
+/* picture on the left, info on the right */
+.creator {
+    display: flex;
+}
+
+
+.creator_img {
+    width: 30%;
+    object-fit: cover;  
+}
+
+/* (everything that isn't the picture) */
+.creator_info {
+    width: 70%;
+}
+
+/* Gray name/title area (also has the .dark class for its color) */
+.pad {
+    padding: 37px 15px;
+}
+
+/* Red facts bar (born, education, major works) */
+.facts {
+    background: #7e1008;
+    padding: 13px 15px;
+}
+
+/* Bio paragraphs + footer shares this dark box */
+.bio {
+    display: flex;
+    align-items: flex-start;
+    margin: 80px 0;
+    padding: 28px 24px;
+    font-size: 18px;
+}
+
+/* Exhibit schedule: left = dates list, right = visitor rules (asked google to help format tickets)  */
+.schedule {
+    display: flex;
+}
+
+/* Left side */
+.schedule_left {
+    width: 57%;
+    padding: 32px 15px;
+}
+
+/* Right side (yellow rules box) */
+.rules {
+    width: 43%;
+    background: #f8cd41;
+    color: #2c2c2c;
+    padding: 20px;
+}
+
+/* Each rule in the yellow box */
+.rules h3 {
+    font-size: 36px;
+    line-height: 36px;
+    margin-top: 56px;
+}
+
+
+.event {
+    display: flex;
+    align-items: center;
+    background: white;
+    color: black;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: 14px;
+    margin-bottom: 24px;
+}
+
+
+.date {
+    width: 16%;
+    margin-right: 3%;
+    background: #dbb844;
+    border-radius: 12px;
+    padding: 6px 0;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Event name + address in the middle */
+.info {
+    width: 50%;
+    margin-right: 3%;
+}
+
+/* "View Tickets" button + price on the right */
+.buy {
+    width: 28%;
+    text-align: center;
+}
+
+/* The black pill-shaped ticket button */
+.buy a {
+    display: block;
+    background: #2c2c2c;
+    color: white;
+    border-radius: 23px;
+    padding: 8px 14px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Footer */
+
+/* Spacing between footer paragraphs */
+footer p {
+    margin: 20px 0;
+}
+
+/* Footer nav */
+.stack {
+    display: flex;
+    flex-direction: column;
+    margin-top: 12px;
+}
+
+.stack a {
+    margin-bottom: 4px;
+    transition: 0.4s;
+}
+
+/* Same hover color change as the header nav */
+.stack a:hover {
+    color: #fee289;
+    transition: 0.4s;
+    text-decoration: underline;
+}
